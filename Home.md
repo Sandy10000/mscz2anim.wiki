@@ -7,3 +7,5 @@ The .mscz file is a zipped xml file. You can choose from two parser modules to r
 1. "Defusedxml" module with additional security measures. (https://pypi.org/project/defusedxml/)  
 
 Add an animation to this piano object. (https://github.com/Sandy10000/blend/blob/main/piano.blend.zip)
+
+Click here for the demonstration video. Video is set to autoplay off, mute.(https://sandy10000.github.io/contents/demonstration/mscz2anim/BWV846Prelude//piano/video/)
